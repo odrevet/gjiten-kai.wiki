@@ -6,12 +6,18 @@ Welcome to the gjitenkai wiki!
 
 ### install required packages (Debian/Ubuntu) 
 
- sudo apt-get install libgtk-3-dev cmake
+```sh
+ sudo apt-get install libgtk-3-dev cmake libsoup-gnome2.4-dev
+``` 
 
 ### Create make file 
 
+``` 
  cmake . 
+``` 
 
 ### Build 
 
+```
  make  
+```
