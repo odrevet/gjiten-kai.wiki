@@ -1,6 +1,6 @@
 Welcome to the gjitenkai wiki!
 
-# Build 
+# Usage 
 
 ## Linux 
 
@@ -16,8 +16,22 @@ Welcome to the gjitenkai wiki!
  cmake . 
 ``` 
 
-### Build 
+### Create binary 
 
 ```
  make  
+```
+
+### Install 
+
+Copy binary and ressource files in the system
+
+``` 
+sudo make install
+```
+
+### Run 
+
+``` 
+gjitenkai
 ```
