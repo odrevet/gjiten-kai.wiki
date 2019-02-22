@@ -1,7 +1,5 @@
 Be sure that a dictionary is loaded (check in the preferences)
 
-If a search
-
 
 
 # Advanced search 
