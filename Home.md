@@ -42,7 +42,7 @@ gjitenkai
 
 * Download `linuxdeploy-x86_64.AppImage` from https://github.com/linuxdeploy/linuxdeploy/releases/tag/continuous
 
-* Download `appimagetool-x86_64.AppImage` from appimage from and https://github.com/AppImage/AppImageKit/releases
+* Download `appimagetool-x86_64.AppImage` from and https://github.com/AppImage/AppImageKit/releases
 
 * Make them exectuable with `chmod +x` 
 
