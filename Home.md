@@ -1,6 +1,6 @@
 Welcome to the gjitenkai wiki!
 
-# Usage 
+# Build from source
 
 ## Linux 
 
@@ -35,3 +35,17 @@ sudo make install
 ``` 
 gjitenkai
 ```
+
+# Create an AppImage
+
+* Build gjitenkai from source
+
+* Download `linuxdeploy-x86_64.AppImage` from https://github.com/linuxdeploy/linuxdeploy/releases/tag/continuous
+
+* Download `appimagetool-x86_64.AppImage` from appimage from and https://github.com/AppImage/AppImageKit/releases
+
+* Make them exectuable with `chmod +x` 
+
+* Put them inside a directory listed in your `$PATH`
+
+* Run `bash utils/build_appimage.sh`
